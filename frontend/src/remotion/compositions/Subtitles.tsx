@@ -8,7 +8,7 @@ import {
   interpolate,
 } from "remotion";
 import type { SubtitleConfig } from "../lib/types";
-import { groupCaptionsIntoBlocks, getActiveWordIndex } from "../lib/captions";
+import { groupCaptionsIntoBlocks, getActiveWordIndex } from "../lib/captions.js";
 import { getFontStack } from "../lib/fonts";
 
 interface SubtitlesProps {

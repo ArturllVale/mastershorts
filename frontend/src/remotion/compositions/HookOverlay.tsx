@@ -8,7 +8,7 @@ import {
   interpolate,
 } from "remotion";
 import type { HookConfig } from "../lib/types";
-import { notoSerifFontFace, NOTO_SERIF_FONT_FAMILY } from "../lib/fonts";
+import { notoSerifFontFace, NOTO_SERIF_FONT_FAMILY } from "../lib/fonts.js";
 
 interface HookOverlayProps {
   config: HookConfig;
