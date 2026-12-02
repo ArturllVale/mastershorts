@@ -9,7 +9,7 @@ import {
 } from "remotion";
 import type { SubtitleConfig } from "../lib/types";
 import { groupCaptionsIntoBlocks, getActiveWordIndex } from "../lib/captions.js";
-import { getFontStack } from "../lib/fonts";
+import { getFontStack } from "../lib/fonts.js";
 
 interface SubtitlesProps {
   config: SubtitleConfig;
